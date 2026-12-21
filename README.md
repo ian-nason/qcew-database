@@ -269,7 +269,7 @@ Artifact: `qcew.duckdb`, 195,571,712 bytes, SHA-256 `89bf1cef54f42f821965df6e907
 
 Verify the recorded artifact SHA-256 after downloading an exact-version copy from the immutable URL above; see [consumer verification](https://github.com/ian-nason/qcew-database/blob/main/docs/CONSUMERS.md) for the tested configuration.
 
-Default-catalog discovery and representative remote queries were verified after the registry merge. Earlier full-download checks used an isolated candidate registry. See [consumer verification](https://github.com/ian-nason/qcew-database/blob/main/docs/CONSUMERS.md) for exact client versions, paths, resource limits and download behavior. The direct URL examples above work independently of the catalog.
+See [consumer verification](https://github.com/ian-nason/qcew-database/blob/main/docs/CONSUMERS.md) for exact client versions, paths, resource limits and download behavior. The direct URL examples above work independently of the catalog.
 
 ### License and Attribution
 
@@ -297,13 +297,6 @@ Use a fresh isolated checkout and output directory. The supervisor bounds memory
 
 ### Changelog
 
-#### 2026-10-18 — Documentation refresh
-
-- Added Python/R quick starts, table descriptions and column counts, view guidance, navigation, and clearer researcher caveats.
-- Database bytes, schema, source locks and validated query results are unchanged. Catalog integration was pending at this documentation checkpoint; it is now complete.
-
 #### 2026-10-18 — Initial release
 
 - QCEW 2025 annual: 3,096,467 rows across 6 tables (48 columns) and the `annual` view. Artifact 195,571,712 bytes, SHA-256 `89bf1cef…edbf8a1d`, commit `334c467d`.
-- Every typed cell verified against an independent read of the pinned source ZIP; disclosure NULLs checked against their own flags; public immutable URL, HTTP range requests and the installed Python and R clients tested after upload.
-- Registry entry initially opened as a draft pull request; later merged after integration review.
